@@ -1,0 +1,177 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------< com.dmu.supplychain:supplychain-ai >-----------------
+[INFO] Building SupplyChainAI 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.2.3:run (default-cli) > test-compile @ supplychain-ai >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ supplychain-ai ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ supplychain-ai ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ supplychain-ai ---
+[INFO] skip non existing resourceDirectory E:\Doc2\backend\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ supplychain-ai ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< spring-boot:3.2.3:run (default-cli) < test-compile @ supplychain-ai <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.2.3:run (default-cli) @ supplychain-ai ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.3)
+
+2026-03-11T18:46:49.238+05:30  INFO 27800 --- [           main] c.d.s.SupplyChainAIApplication           : Starting SupplyChainAIApplication using Java 17.0.16 with PID 27800 (E:\Doc2\backend\target\classes started by Dell in E:\Doc2\backend)
+2026-03-11T18:46:49.241+05:30  INFO 27800 --- [           main] c.d.s.SupplyChainAIApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-03-11T18:46:50.012+05:30  INFO 27800 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-11T18:46:50.077+05:30  INFO 27800 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 60 ms. Found 4 JPA repository interfaces.
+2026-03-11T18:46:50.784+05:30  INFO 27800 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8082 (http)
+2026-03-11T18:46:50.800+05:30  INFO 27800 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-11T18:46:50.800+05:30  INFO 27800 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.19]
+2026-03-11T18:46:50.884+05:30  INFO 27800 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-03-11T18:46:50.884+05:30  INFO 27800 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1579 ms
+2026-03-11T18:46:51.114+05:30  INFO 27800 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-11T18:46:51.225+05:30  INFO 27800 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-03-11T18:46:51.289+05:30  INFO 27800 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-03-11T18:46:51.565+05:30  INFO 27800 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-11T18:46:51.603+05:30  INFO 27800 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-11T18:46:51.792+05:30  INFO 27800 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1515f782
+2026-03-11T18:46:51.797+05:30  INFO 27800 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-11T18:46:52.907+05:30  INFO 27800 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-11T18:46:53.008+05:30  INFO 27800 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-11T18:46:53.363+05:30  WARN 27800 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-11T18:46:53.376+05:30  WARN 27800 --- [           main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 517b9536-acfe-4df5-b8eb-9ac581d88df8
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-03-11T18:46:53.697+05:30  INFO 27800 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@74d3b331, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@13552290, org.springframework.security.web.context.SecurityContextHolderFilter@21d6dc81, org.springframework.security.web.header.HeaderWriterFilter@620f7a39, org.springframework.web.filter.CorsFilter@188ab96, org.springframework.security.web.authentication.logout.LogoutFilter@7a6b214c, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@769f6023, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@38a61c81, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@6705fb02, org.springframework.security.web.access.ExceptionTranslationFilter@7d44eab, org.springframework.security.web.access.intercept.AuthorizationFilter@79d3c655]
+2026-03-11T18:46:53.993+05:30  INFO 27800 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8082 (http) with context path ''
+2026-03-11T18:46:54.007+05:30  INFO 27800 --- [           main] c.d.s.SupplyChainAIApplication           : Started SupplyChainAIApplication in 5.331 seconds (process running for 5.724)
+Hibernate: select count(*) from vendor v1_0
+2026-03-11T18:47:55.936+05:30  INFO 27800 --- [nio-8082-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-11T18:47:55.938+05:30  INFO 27800 --- [nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-11T18:47:55.939+05:30  INFO 27800 --- [nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+Hibernate: select count(*) from vendor v1_0
+Hibernate: select count(*) from vendor v1_0
+Hibernate: select count(*) from vendor v1_0
+Hibernate: select count(*) from vendor v1_0
+Hibernate: select v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from vendor v1_0
+Hibernate: select po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,po1_0.vendor_id from purchase_order po1_0
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from invoice i1_0 left join purchase_order po1_0 on po1_0.id=i1_0.purchase_order_id left join vendor v1_0 on v1_0.id=po1_0.vendor_id where i1_0.purchase_order_id=?
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from invoice i1_0 left join purchase_order po1_0 on po1_0.id=i1_0.purchase_order_id left join vendor v1_0 on v1_0.id=po1_0.vendor_id where i1_0.purchase_order_id=?
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,i1_0.purchase_order_id from invoice i1_0
+Gemini AI integration failed (Model: gemini-pro), using local fallback: 404 Not Found: "{<EOL>  "error": {<EOL>    "code": 404,<EOL>    "message": "models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",<EOL>    "status": "NOT_FOUND"<EOL>  }<EOL>}<EOL>"
+Hibernate: select v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from vendor v1_0
+Hibernate: select po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,po1_0.vendor_id from purchase_order po1_0
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from invoice i1_0 left join purchase_order po1_0 on po1_0.id=i1_0.purchase_order_id left join vendor v1_0 on v1_0.id=po1_0.vendor_id where i1_0.purchase_order_id=?
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from invoice i1_0 left join purchase_order po1_0 on po1_0.id=i1_0.purchase_order_id left join vendor v1_0 on v1_0.id=po1_0.vendor_id where i1_0.purchase_order_id=?
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,i1_0.purchase_order_id from invoice i1_0
+Gemini AI integration failed (Model: gemini-pro), using local fallback: 404 Not Found: "{<EOL>  "error": {<EOL>    "code": 404,<EOL>    "message": "models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",<EOL>    "status": "NOT_FOUND"<EOL>  }<EOL>}<EOL>"
+Hibernate: select v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from vendor v1_0
+Hibernate: select po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,po1_0.vendor_id from purchase_order po1_0
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from invoice i1_0 left join purchase_order po1_0 on po1_0.id=i1_0.purchase_order_id left join vendor v1_0 on v1_0.id=po1_0.vendor_id where i1_0.purchase_order_id=?
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from invoice i1_0 left join purchase_order po1_0 on po1_0.id=i1_0.purchase_order_id left join vendor v1_0 on v1_0.id=po1_0.vendor_id where i1_0.purchase_order_id=?
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,i1_0.purchase_order_id from invoice i1_0
+Gemini AI integration failed (Model: gemini-pro), using local fallback: 404 Not Found: "{<EOL>  "error": {<EOL>    "code": 404,<EOL>    "message": "models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",<EOL>    "status": "NOT_FOUND"<EOL>  }<EOL>}<EOL>"
+Hibernate: select v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from vendor v1_0
+Hibernate: select po1_0.vendor_id,po1_0.id,i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount from purchase_order po1_0 left join invoice i1_0 on po1_0.id=i1_0.purchase_order_id where po1_0.vendor_id=?
+Hibernate: select v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from vendor v1_0
+Hibernate: select po1_0.vendor_id,po1_0.id,i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount from purchase_order po1_0 left join invoice i1_0 on po1_0.id=i1_0.purchase_order_id where po1_0.vendor_id=?
+2026-03-11T18:48:39.956+05:30  WARN 27800 --- [nio-8082-exec-2] .w.s.m.s.DefaultHandlerExceptionResolver : Ignoring exception, response committed already: org.springframework.http.converter.HttpMessageNotWritableException: Could not write JSON: Infinite recursion (StackOverflowError)
+2026-03-11T18:48:39.956+05:30  WARN 27800 --- [nio-8082-exec-3] .w.s.m.s.DefaultHandlerExceptionResolver : Ignoring exception, response committed already: org.springframework.http.converter.HttpMessageNotWritableException: Could not write JSON: Infinite recursion (StackOverflowError)
+2026-03-11T18:48:39.957+05:30  WARN 27800 --- [nio-8082-exec-2] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.http.converter.HttpMessageNotWritableException: Could not write JSON: Infinite recursion (StackOverflowError)]
+2026-03-11T18:48:39.958+05:30  WARN 27800 --- [nio-8082-exec-3] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.http.converter.HttpMessageNotWritableException: Could not write JSON: Infinite recursion (StackOverflowError)]
+Hibernate: select v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from vendor v1_0
+Hibernate: select po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,po1_0.vendor_id from purchase_order po1_0
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from invoice i1_0 left join purchase_order po1_0 on po1_0.id=i1_0.purchase_order_id left join vendor v1_0 on v1_0.id=po1_0.vendor_id where i1_0.purchase_order_id=?
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from invoice i1_0 left join purchase_order po1_0 on po1_0.id=i1_0.purchase_order_id left join vendor v1_0 on v1_0.id=po1_0.vendor_id where i1_0.purchase_order_id=?
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,i1_0.purchase_order_id from invoice i1_0
+Gemini AI integration failed (Model: gemini-pro), using local fallback: 404 Not Found: "{<EOL>  "error": {<EOL>    "code": 404,<EOL>    "message": "models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",<EOL>    "status": "NOT_FOUND"<EOL>  }<EOL>}<EOL>"
+Hibernate: select v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from vendor v1_0
+Hibernate: select po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,po1_0.vendor_id from purchase_order po1_0
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from invoice i1_0 left join purchase_order po1_0 on po1_0.id=i1_0.purchase_order_id left join vendor v1_0 on v1_0.id=po1_0.vendor_id where i1_0.purchase_order_id=?
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from invoice i1_0 left join purchase_order po1_0 on po1_0.id=i1_0.purchase_order_id left join vendor v1_0 on v1_0.id=po1_0.vendor_id where i1_0.purchase_order_id=?
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,i1_0.purchase_order_id from invoice i1_0
+Gemini AI integration failed (Model: gemini-pro), using local fallback: 404 Not Found: "{<EOL>  "error": {<EOL>    "code": 404,<EOL>    "message": "models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",<EOL>    "status": "NOT_FOUND"<EOL>  }<EOL>}<EOL>"
+Hibernate: select v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from vendor v1_0
+Hibernate: select po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,po1_0.vendor_id from purchase_order po1_0
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from invoice i1_0 left join purchase_order po1_0 on po1_0.id=i1_0.purchase_order_id left join vendor v1_0 on v1_0.id=po1_0.vendor_id where i1_0.purchase_order_id=?
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from invoice i1_0 left join purchase_order po1_0 on po1_0.id=i1_0.purchase_order_id left join vendor v1_0 on v1_0.id=po1_0.vendor_id where i1_0.purchase_order_id=?
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,i1_0.purchase_order_id from invoice i1_0
+Gemini AI integration failed (Model: gemini-pro), using local fallback: 404 Not Found: "{<EOL>  "error": {<EOL>    "code": 404,<EOL>    "message": "models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",<EOL>    "status": "NOT_FOUND"<EOL>  }<EOL>}<EOL>"
+Hibernate: select v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from vendor v1_0
+Hibernate: select po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,po1_0.vendor_id from purchase_order po1_0
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from invoice i1_0 left join purchase_order po1_0 on po1_0.id=i1_0.purchase_order_id left join vendor v1_0 on v1_0.id=po1_0.vendor_id where i1_0.purchase_order_id=?
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from invoice i1_0 left join purchase_order po1_0 on po1_0.id=i1_0.purchase_order_id left join vendor v1_0 on v1_0.id=po1_0.vendor_id where i1_0.purchase_order_id=?
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,i1_0.purchase_order_id from invoice i1_0
+Gemini AI integration failed (Model: gemini-pro), using local fallback: 404 Not Found: "{<EOL>  "error": {<EOL>    "code": 404,<EOL>    "message": "models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",<EOL>    "status": "NOT_FOUND"<EOL>  }<EOL>}<EOL>"
+Hibernate: select v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from vendor v1_0
+Hibernate: select po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,po1_0.vendor_id from purchase_order po1_0
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from invoice i1_0 left join purchase_order po1_0 on po1_0.id=i1_0.purchase_order_id left join vendor v1_0 on v1_0.id=po1_0.vendor_id where i1_0.purchase_order_id=?
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from invoice i1_0 left join purchase_order po1_0 on po1_0.id=i1_0.purchase_order_id left join vendor v1_0 on v1_0.id=po1_0.vendor_id where i1_0.purchase_order_id=?
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,i1_0.purchase_order_id from invoice i1_0
+Gemini AI integration failed (Model: gemini-pro), using local fallback: 404 Not Found: "{<EOL>  "error": {<EOL>    "code": 404,<EOL>    "message": "models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",<EOL>    "status": "NOT_FOUND"<EOL>  }<EOL>}<EOL>"
+Hibernate: select count(*) from vendor v1_0
+Hibernate: select count(*) from vendor v1_0
+2026-03-11T19:00:27.935+05:30  WARN 27800 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m35s899ms618µs400ns).
+Hibernate: select count(*) from vendor v1_0
+Hibernate: select count(*) from vendor v1_0
+Hibernate: select v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from vendor v1_0
+Hibernate: select po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,po1_0.vendor_id from purchase_order po1_0
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from invoice i1_0 left join purchase_order po1_0 on po1_0.id=i1_0.purchase_order_id left join vendor v1_0 on v1_0.id=po1_0.vendor_id where i1_0.purchase_order_id=?
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from invoice i1_0 left join purchase_order po1_0 on po1_0.id=i1_0.purchase_order_id left join vendor v1_0 on v1_0.id=po1_0.vendor_id where i1_0.purchase_order_id=?
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,i1_0.purchase_order_id from invoice i1_0
+Gemini AI integration failed (Model: gemini-pro), using local fallback: 400 Bad Request: "{<EOL>  "error": {<EOL>    "code": 400,<EOL>    "message": "API Key not found. Please pass a valid API key.",<EOL>    "status": "INVALID_ARGUMENT",<EOL>    "details": [<EOL>      {<EOL>        "@type": "type.googleapis.com/google.rpc.ErrorInfo",<EOL>        "reason": "API_KEY_INVALID",<EOL>        "domain": "googleapis.com",<EOL>        "metadata": {<EOL>          "service": "generativelanguage.googleapis.com"<EOL>        }<EOL>      },<EOL>      {<EOL>        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",<EOL>        "locale": "en-US",<EOL>        "message": "API Key not found. Please pass a valid API key."<EOL>      }<EOL>    ]<EOL>  }<EOL>}<EOL>"
+2026-03-11T19:52:12.452+05:30  WARN 27800 --- [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=51m44s517ms189µs700ns).
+Hibernate: select v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from vendor v1_0
+Hibernate: select po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,po1_0.vendor_id from purchase_order po1_0
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from invoice i1_0 left join purchase_order po1_0 on po1_0.id=i1_0.purchase_order_id left join vendor v1_0 on v1_0.id=po1_0.vendor_id where i1_0.purchase_order_id=?
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from invoice i1_0 left join purchase_order po1_0 on po1_0.id=i1_0.purchase_order_id left join vendor v1_0 on v1_0.id=po1_0.vendor_id where i1_0.purchase_order_id=?
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,i1_0.purchase_order_id from invoice i1_0
+Gemini AI integration failed (Model: gemini-pro), using local fallback: 400 Bad Request: "{<EOL>  "error": {<EOL>    "code": 400,<EOL>    "message": "API Key not found. Please pass a valid API key.",<EOL>    "status": "INVALID_ARGUMENT",<EOL>    "details": [<EOL>      {<EOL>        "@type": "type.googleapis.com/google.rpc.ErrorInfo",<EOL>        "reason": "API_KEY_INVALID",<EOL>        "domain": "googleapis.com",<EOL>        "metadata": {<EOL>          "service": "generativelanguage.googleapis.com"<EOL>        }<EOL>      },<EOL>      {<EOL>        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",<EOL>        "locale": "en-US",<EOL>        "message": "API Key not found. Please pass a valid API key."<EOL>      }<EOL>    ]<EOL>  }<EOL>}<EOL>"
+Hibernate: select v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from vendor v1_0
+Hibernate: select po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,po1_0.vendor_id from purchase_order po1_0
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from invoice i1_0 left join purchase_order po1_0 on po1_0.id=i1_0.purchase_order_id left join vendor v1_0 on v1_0.id=po1_0.vendor_id where i1_0.purchase_order_id=?
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from invoice i1_0 left join purchase_order po1_0 on po1_0.id=i1_0.purchase_order_id left join vendor v1_0 on v1_0.id=po1_0.vendor_id where i1_0.purchase_order_id=?
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,i1_0.purchase_order_id from invoice i1_0
+Gemini AI integration failed (Model: gemini-pro), using local fallback: 400 Bad Request: "{<EOL>  "error": {<EOL>    "code": 400,<EOL>    "message": "API Key not found. Please pass a valid API key.",<EOL>    "status": "INVALID_ARGUMENT",<EOL>    "details": [<EOL>      {<EOL>        "@type": "type.googleapis.com/google.rpc.ErrorInfo",<EOL>        "reason": "API_KEY_INVALID",<EOL>        "domain": "googleapis.com",<EOL>        "metadata": {<EOL>          "service": "generativelanguage.googleapis.com"<EOL>        }<EOL>      },<EOL>      {<EOL>        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",<EOL>        "locale": "en-US",<EOL>        "message": "API Key not found. Please pass a valid API key."<EOL>      }<EOL>    ]<EOL>  }<EOL>}<EOL>"
+Hibernate: select v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from vendor v1_0
+Hibernate: select po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,po1_0.vendor_id from purchase_order po1_0
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from invoice i1_0 left join purchase_order po1_0 on po1_0.id=i1_0.purchase_order_id left join vendor v1_0 on v1_0.id=po1_0.vendor_id where i1_0.purchase_order_id=?
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from invoice i1_0 left join purchase_order po1_0 on po1_0.id=i1_0.purchase_order_id left join vendor v1_0 on v1_0.id=po1_0.vendor_id where i1_0.purchase_order_id=?
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,i1_0.purchase_order_id from invoice i1_0
+Gemini AI integration failed (Model: gemini-pro), using local fallback: 400 Bad Request: "{<EOL>  "error": {<EOL>    "code": 400,<EOL>    "message": "API Key not found. Please pass a valid API key.",<EOL>    "status": "INVALID_ARGUMENT",<EOL>    "details": [<EOL>      {<EOL>        "@type": "type.googleapis.com/google.rpc.ErrorInfo",<EOL>        "reason": "API_KEY_INVALID",<EOL>        "domain": "googleapis.com",<EOL>        "metadata": {<EOL>          "service": "generativelanguage.googleapis.com"<EOL>        }<EOL>      },<EOL>      {<EOL>        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",<EOL>        "locale": "en-US",<EOL>        "message": "API Key not found. Please pass a valid API key."<EOL>      }<EOL>    ]<EOL>  }<EOL>}<EOL>"
+Hibernate: select v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from vendor v1_0
+Hibernate: select po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,po1_0.vendor_id from purchase_order po1_0
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from invoice i1_0 left join purchase_order po1_0 on po1_0.id=i1_0.purchase_order_id left join vendor v1_0 on v1_0.id=po1_0.vendor_id where i1_0.purchase_order_id=?
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,po1_0.id,po1_0.order_date,po1_0.sku,po1_0.status,po1_0.total_amount,v1_0.id,v1_0.ai_summary,v1_0.email,v1_0.name,v1_0.performance_score,v1_0.status from invoice i1_0 left join purchase_order po1_0 on po1_0.id=i1_0.purchase_order_id left join vendor v1_0 on v1_0.id=po1_0.vendor_id where i1_0.purchase_order_id=?
+Hibernate: select i1_0.id,i1_0.ai_extraction_logs,i1_0.amount,i1_0.invoice_number,i1_0.is_verified,i1_0.purchase_order_id from invoice i1_0
+Gemini AI integration failed (Model: gemini-pro), using local fallback: 400 Bad Request: "{<EOL>  "error": {<EOL>    "code": 400,<EOL>    "message": "API Key not found. Please pass a valid API key.",<EOL>    "status": "INVALID_ARGUMENT",<EOL>    "details": [<EOL>      {<EOL>        "@type": "type.googleapis.com/google.rpc.ErrorInfo",<EOL>        "reason": "API_KEY_INVALID",<EOL>        "domain": "googleapis.com",<EOL>        "metadata": {<EOL>          "service": "generativelanguage.googleapis.com"<EOL>        }<EOL>      },<EOL>      {<EOL>        "@type": "type.googleapis.com/google.rpc.LocalizedMessage",<EOL>        "locale": "en-US",<EOL>        "message": "API Key not found. Please pass a valid API key."<EOL>      }<EOL>    ]<EOL>  }<EOL>}<EOL>"
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:18 h
+[INFO] Finished at: 2026-03-11T20:05:36+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.2.3:run (default-cli) on project supplychain-ai: Process terminated with exit code: 1 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
